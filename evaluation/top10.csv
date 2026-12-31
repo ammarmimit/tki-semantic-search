@@ -1,0 +1,481 @@
+metode,query_id,rank,doc_id,judul,relevan
+TF-IDF + Cosine,Q1,1,D191,Vaksin Covid-19,1
+TF-IDF + Cosine,Q1,2,D131,Vaksin Covid-19 Moderna,1
+TF-IDF + Cosine,Q1,3,D148,Vaksin Covid-19 Oxford–AstraZeneca,1
+TF-IDF + Cosine,Q1,4,D24,Gejala Covid-19,0
+TF-IDF + Cosine,Q1,5,D224,Kesehatan mental selama pandemi Covid-19,0
+TF-IDF + Cosine,Q1,6,D204,Vaksin Covid-19 Sputnik V,1
+TF-IDF + Cosine,Q1,7,D175,Vaksin Covid-19 Pfizer–BioNTech,1
+TF-IDF + Cosine,Q1,8,D162,Vaksin batuk rejan,0
+TF-IDF + Cosine,Q1,9,D257,Covid-19,0
+TF-IDF + Cosine,Q1,10,D294,Vaksin ensefalitis Jepang,0
+TF-IDF + Cosine,Q2,1,D271,Enalapril,1
+TF-IDF + Cosine,Q2,2,D209,Sindrom koroner akut,0
+TF-IDF + Cosine,Q2,3,D140,Benazepril,1
+TF-IDF + Cosine,Q2,4,D180,Sindrom Eisenmenger,0
+TF-IDF + Cosine,Q2,5,D8,Obat,0
+TF-IDF + Cosine,Q2,6,D42,Amlodipin,1
+TF-IDF + Cosine,Q2,7,D233,Vaksin demam berdarah,0
+TF-IDF + Cosine,Q2,8,D106,Bradikardia,0
+TF-IDF + Cosine,Q2,9,D251,Nifedipin,1
+TF-IDF + Cosine,Q2,10,D99,Antiplatelet,0
+TF-IDF + Cosine,Q3,1,D266,Kanker prostat,0
+TF-IDF + Cosine,Q3,2,D101,Antiandrogen nonsteroid,1
+TF-IDF + Cosine,Q3,3,D3,Kanker,0
+TF-IDF + Cosine,Q3,4,D186,Enzalutamida,1
+TF-IDF + Cosine,Q3,5,D79,Alkohol dan kanker,0
+TF-IDF + Cosine,Q3,6,D128,Antiandrogen steroid,1
+TF-IDF + Cosine,Q3,7,D173,Dutasterid,0
+TF-IDF + Cosine,Q3,8,D242,Kanker mulut,0
+TF-IDF + Cosine,Q3,9,D250,Kanker nasofaring,0
+TF-IDF + Cosine,Q3,10,D10,Kanker paru-paru,0
+TF-IDF + Cosine,Q4,1,D18,Aritmia,1
+TF-IDF + Cosine,Q4,2,D106,Bradikardia,1
+TF-IDF + Cosine,Q4,3,D187,Penyakit jantung hipertensi,0
+TF-IDF + Cosine,Q4,4,D159,Penyakit jantung bawaan,0
+TF-IDF + Cosine,Q4,5,D259,Hipotermia,0
+TF-IDF + Cosine,Q4,6,D222,Ivabradin,0
+TF-IDF + Cosine,Q4,7,D230,Henti jantung,0
+TF-IDF + Cosine,Q4,8,D4,Asma jantung,0
+TF-IDF + Cosine,Q4,9,D135,Diltiazem,0
+TF-IDF + Cosine,Q4,10,D114,Iskemia koroner,0
+TF-IDF + Cosine,Q5,1,D291,Palpitasi,0
+TF-IDF + Cosine,Q5,2,D106,Bradikardia,0
+TF-IDF + Cosine,Q5,3,D195,Isosorbid mononitrat,1
+TF-IDF + Cosine,Q5,4,D86,Tanda dan gejala,0
+TF-IDF + Cosine,Q5,5,D274,Kanker testis,0
+TF-IDF + Cosine,Q5,6,D8,Obat,0
+TF-IDF + Cosine,Q5,7,D280,Klomipramin,0
+TF-IDF + Cosine,Q5,8,D114,Iskemia koroner,0
+TF-IDF + Cosine,Q5,9,D10,Kanker paru-paru,0
+TF-IDF + Cosine,Q5,10,D167,Isosorbid dinitrat,1
+TF-IDF + Cosine,Q6,1,D31,Klasifikasi gangguan jiwa,0
+TF-IDF + Cosine,Q6,2,D9,Anoreksia (gejala),0
+TF-IDF + Cosine,Q6,3,D241,Orthorexia nervosa,1
+TF-IDF + Cosine,Q6,4,D71,Anoreksia nervosa,1
+TF-IDF + Cosine,Q6,5,D261,Makanan rumahan,0
+TF-IDF + Cosine,Q6,6,D155,Stres traumatis,0
+TF-IDF + Cosine,Q6,7,D127,Bulimia nervosa,1
+TF-IDF + Cosine,Q6,8,D90,Gangguan psikiatri pada persalinan,0
+TF-IDF + Cosine,Q6,9,D123,Disregulasi emosi,0
+TF-IDF + Cosine,Q6,10,D280,Klomipramin,0
+TF-IDF + Cosine,Q7,1,D3,Kanker,0
+TF-IDF + Cosine,Q7,2,D41,Kanker kulit,1
+TF-IDF + Cosine,Q7,3,D79,Alkohol dan kanker,0
+TF-IDF + Cosine,Q7,4,D305,Karsinoma sel skuamosa,1
+TF-IDF + Cosine,Q7,5,D242,Kanker mulut,0
+TF-IDF + Cosine,Q7,6,D250,Kanker nasofaring,0
+TF-IDF + Cosine,Q7,7,D10,Kanker paru-paru,0
+TF-IDF + Cosine,Q7,8,D208,Kanker hati,0
+TF-IDF + Cosine,Q7,9,D258,Kanker payudara,0
+TF-IDF + Cosine,Q7,10,D274,Kanker testis,0
+TF-IDF + Cosine,Q8,1,D111,Batuk rejan,1
+TF-IDF + Cosine,Q8,2,D171,Antitusif,0
+TF-IDF + Cosine,Q8,3,D205,Dekstrometorfan,0
+TF-IDF + Cosine,Q8,4,D24,Gejala Covid-19,0
+TF-IDF + Cosine,Q8,5,D271,Enalapril,0
+TF-IDF + Cosine,Q8,6,D162,Vaksin batuk rejan,1
+TF-IDF + Cosine,Q8,7,D257,Covid-19,0
+TF-IDF + Cosine,Q8,8,D140,Benazepril,0
+TF-IDF + Cosine,Q8,9,D46,Agen mukoaktif,0
+TF-IDF + Cosine,Q8,10,D236,Kanker laring,0
+TF-IDF + Cosine,Q9,1,D277,Menyusui dan kesehatan jiwa,1
+TF-IDF + Cosine,Q9,2,D90,Gangguan psikiatri pada persalinan,1
+TF-IDF + Cosine,Q9,3,D265,Depresi prenatal,1
+TF-IDF + Cosine,Q9,4,D48,Kelainan bawaan,0
+TF-IDF + Cosine,Q9,5,D282,EUROCAT,0
+TF-IDF + Cosine,Q9,6,D165,Duktus arteriosus paten,0
+TF-IDF + Cosine,Q9,7,D153,Sindrom Edwards,0
+TF-IDF + Cosine,Q9,8,D155,Stres traumatis,0
+TF-IDF + Cosine,Q9,9,D159,Penyakit jantung bawaan,0
+TF-IDF + Cosine,Q9,10,D219,Psikosis pascapersalinan,1
+TF-IDF + Cosine,Q10,1,D145,Gangguan delusi,1
+TF-IDF + Cosine,Q10,2,D107,Delusi,1
+TF-IDF + Cosine,Q10,3,D181,Parafrenia,1
+TF-IDF + Cosine,Q10,4,D74,Psikosis AI,1
+TF-IDF + Cosine,Q10,5,D219,Psikosis pascapersalinan,1
+TF-IDF + Cosine,Q10,6,D34,Psikosis,1
+TF-IDF + Cosine,Q10,7,D86,Tanda dan gejala,0
+TF-IDF + Cosine,Q10,8,D292,Skizofrenia,1
+TF-IDF + Cosine,Q10,9,D205,Dekstrometorfan,0
+TF-IDF + Cosine,Q10,10,D90,Gangguan psikiatri pada persalinan,0
+TF-IDF + Cosine,Q11,1,D177,Karantina wilayah akibat Covid-19,1
+TF-IDF + Cosine,Q11,2,D30,Karantina,0
+TF-IDF + Cosine,Q11,3,D150,Karantina wilayah,1
+TF-IDF + Cosine,Q11,4,D120,Fasilitas karantina bergerak,0
+TF-IDF + Cosine,Q11,5,D303,Demam Zika,0
+TF-IDF + Cosine,Q11,6,D199,Pembatasan sosial,1
+TF-IDF + Cosine,Q11,7,D282,EUROCAT,0
+TF-IDF + Cosine,Q11,8,D224,Kesehatan mental selama pandemi Covid-19,0
+TF-IDF + Cosine,Q11,9,D85,Cordon sanitaire,1
+TF-IDF + Cosine,Q11,10,D257,Covid-19,0
+TF-IDF + Cosine,Q12,1,D171,Antitusif,1
+TF-IDF + Cosine,Q12,2,D111,Batuk rejan,0
+TF-IDF + Cosine,Q12,3,D205,Dekstrometorfan,1
+TF-IDF + Cosine,Q12,4,D271,Enalapril,0
+TF-IDF + Cosine,Q12,5,D162,Vaksin batuk rejan,0
+TF-IDF + Cosine,Q12,6,D24,Gejala Covid-19,0
+TF-IDF + Cosine,Q12,7,D140,Benazepril,0
+TF-IDF + Cosine,Q12,8,D257,Covid-19,0
+TF-IDF + Cosine,Q12,9,D46,Agen mukoaktif,1
+TF-IDF + Cosine,Q12,10,D236,Kanker laring,0
+BM25,Q1,1,D191,Vaksin Covid-19,1
+BM25,Q1,2,D148,Vaksin Covid-19 Oxford–AstraZeneca,1
+BM25,Q1,3,D131,Vaksin Covid-19 Moderna,1
+BM25,Q1,4,D204,Vaksin Covid-19 Sputnik V,1
+BM25,Q1,5,D175,Vaksin Covid-19 Pfizer–BioNTech,1
+BM25,Q1,6,D257,Covid-19,0
+BM25,Q1,7,D54,CoronaVac,1
+BM25,Q1,8,D24,Gejala Covid-19,0
+BM25,Q1,9,D224,Kesehatan mental selama pandemi Covid-19,0
+BM25,Q1,10,D177,Karantina wilayah akibat Covid-19,0
+BM25,Q2,1,D140,Benazepril,1
+BM25,Q2,2,D42,Amlodipin,1
+BM25,Q2,3,D251,Nifedipin,1
+BM25,Q2,4,D271,Enalapril,1
+BM25,Q2,5,D209,Sindrom koroner akut,0
+BM25,Q2,6,D114,Iskemia koroner,0
+BM25,Q2,7,D239,Dimerkaprol,0
+BM25,Q2,8,D106,Bradikardia,0
+BM25,Q2,9,D11,Amil nitrit,0
+BM25,Q2,10,D105,Sindrom Brugada,0
+BM25,Q3,1,D266,Kanker prostat,0
+BM25,Q3,2,D186,Enzalutamida,1
+BM25,Q3,3,D101,Antiandrogen nonsteroid,1
+BM25,Q3,4,D173,Dutasterid,0
+BM25,Q3,5,D128,Antiandrogen steroid,1
+BM25,Q3,6,D32,Abirateron asetat,1
+BM25,Q3,7,D143,Apalutamida,1
+BM25,Q3,8,D158,Bikalutamida,1
+BM25,Q3,9,D72,Antiandrogen,1
+BM25,Q3,10,D63,Alilestrenol,0
+BM25,Q4,1,D259,Hipotermia,0
+BM25,Q4,2,D18,Aritmia,1
+BM25,Q4,3,D106,Bradikardia,1
+BM25,Q4,4,D132,Atropin,0
+BM25,Q4,5,D222,Ivabradin,0
+BM25,Q4,6,D135,Diltiazem,0
+BM25,Q4,7,D267,Sindrom Lazarus,0
+BM25,Q4,8,D114,Iskemia koroner,0
+BM25,Q4,9,D277,Menyusui dan kesehatan jiwa,0
+BM25,Q4,10,D167,Isosorbid dinitrat,0
+BM25,Q5,1,D291,Palpitasi,0
+BM25,Q5,2,D195,Isosorbid mononitrat,1
+BM25,Q5,3,D106,Bradikardia,0
+BM25,Q5,4,D167,Isosorbid dinitrat,1
+BM25,Q5,5,D237,Sindrom Kounis,0
+BM25,Q5,6,D122,Dietilen glikol dinitrat,0
+BM25,Q5,7,D209,Sindrom koroner akut,0
+BM25,Q5,8,D159,Penyakit jantung bawaan,0
+BM25,Q5,9,D218,Penyakit katup jantung,0
+BM25,Q5,10,D10,Kanker paru-paru,0
+BM25,Q6,1,D241,Orthorexia nervosa,1
+BM25,Q6,2,D9,Anoreksia (gejala),0
+BM25,Q6,3,D304,Pika (kelainan),1
+BM25,Q6,4,D160,Hiperaktivitas,0
+BM25,Q6,5,D71,Anoreksia nervosa,1
+BM25,Q6,6,D36,Rakitis,0
+BM25,Q6,7,D211,Keperawatan jiwa,0
+BM25,Q6,8,D273,Autisme,0
+BM25,Q6,9,D170,Kolekalsiferol,0
+BM25,Q6,10,D280,Klomipramin,0
+BM25,Q7,1,D41,Kanker kulit,1
+BM25,Q7,2,D305,Karsinoma sel skuamosa,1
+BM25,Q7,3,D258,Kanker payudara,0
+BM25,Q7,4,D289,Sindrom Birt–Hogg–Dubé,0
+BM25,Q7,5,D266,Kanker prostat,0
+BM25,Q7,6,D250,Kanker nasofaring,0
+BM25,Q7,7,D49,Osimertinib,0
+BM25,Q7,8,D61,Vitamin D,0
+BM25,Q7,9,D242,Kanker mulut,0
+BM25,Q7,10,D297,Adenoma,0
+BM25,Q8,1,D111,Batuk rejan,1
+BM25,Q8,2,D24,Gejala Covid-19,0
+BM25,Q8,3,D257,Covid-19,0
+BM25,Q8,4,D271,Enalapril,0
+BM25,Q8,5,D171,Antitusif,0
+BM25,Q8,6,D234,Fitomedisin,0
+BM25,Q8,7,D162,Vaksin batuk rejan,1
+BM25,Q8,8,D205,Dekstrometorfan,0
+BM25,Q8,9,D158,Bikalutamida,0
+BM25,Q8,10,D46,Agen mukoaktif,0
+BM25,Q9,1,D90,Gangguan psikiatri pada persalinan,1
+BM25,Q9,2,D265,Depresi prenatal,1
+BM25,Q9,3,D277,Menyusui dan kesehatan jiwa,1
+BM25,Q9,4,D165,Duktus arteriosus paten,0
+BM25,Q9,5,D48,Kelainan bawaan,0
+BM25,Q9,6,D153,Sindrom Edwards,0
+BM25,Q9,7,D219,Psikosis pascapersalinan,1
+BM25,Q9,8,D159,Penyakit jantung bawaan,0
+BM25,Q9,9,D273,Autisme,0
+BM25,Q9,10,D286,Asam folat,0
+BM25,Q10,1,D145,Gangguan delusi,1
+BM25,Q10,2,D181,Parafrenia,1
+BM25,Q10,3,D107,Delusi,1
+BM25,Q10,4,D219,Psikosis pascapersalinan,1
+BM25,Q10,5,D74,Psikosis AI,1
+BM25,Q10,6,D34,Psikosis,1
+BM25,Q10,7,D86,Tanda dan gejala,0
+BM25,Q10,8,D90,Gangguan psikiatri pada persalinan,0
+BM25,Q10,9,D292,Skizofrenia,1
+BM25,Q10,10,D52,Kesehatan mental Yesus,0
+BM25,Q11,1,D177,Karantina wilayah akibat Covid-19,1
+BM25,Q11,2,D150,Karantina wilayah,1
+BM25,Q11,3,D30,Karantina,0
+BM25,Q11,4,D199,Pembatasan sosial,1
+BM25,Q11,5,D120,Fasilitas karantina bergerak,0
+BM25,Q11,6,D77,Penyakit kuda Afrika,0
+BM25,Q11,7,D224,Kesehatan mental selama pandemi Covid-19,0
+BM25,Q11,8,D303,Demam Zika,0
+BM25,Q11,9,D282,EUROCAT,0
+BM25,Q11,10,D85,Cordon sanitaire,1
+BM25,Q12,1,D171,Antitusif,1
+BM25,Q12,2,D205,Dekstrometorfan,1
+BM25,Q12,3,D46,Agen mukoaktif,1
+BM25,Q12,4,D111,Batuk rejan,0
+BM25,Q12,5,D140,Benazepril,0
+BM25,Q12,6,D162,Vaksin batuk rejan,0
+BM25,Q12,7,D236,Kanker laring,0
+BM25,Q12,8,D271,Enalapril,0
+BM25,Q12,9,D257,Covid-19,0
+BM25,Q12,10,D24,Gejala Covid-19,0
+Semantic (E5),Q1,1,D191,Vaksin Covid-19,1
+Semantic (E5),Q1,2,D148,Vaksin Covid-19 Oxford–AstraZeneca,1
+Semantic (E5),Q1,3,D175,Vaksin Covid-19 Pfizer–BioNTech,1
+Semantic (E5),Q1,4,D131,Vaksin Covid-19 Moderna,1
+Semantic (E5),Q1,5,D204,Vaksin Covid-19 Sputnik V,1
+Semantic (E5),Q1,6,D54,CoronaVac,1
+Semantic (E5),Q1,7,D257,Covid-19,0
+Semantic (E5),Q1,8,D22,Vaksin hepatitis A,0
+Semantic (E5),Q1,9,D29,Vaksin cacar air,0
+Semantic (E5),Q1,10,D246,Vaksin tifoid,0
+Semantic (E5),Q2,1,D42,Amlodipin,1
+Semantic (E5),Q2,2,D140,Benazepril,1
+Semantic (E5),Q2,3,D251,Nifedipin,1
+Semantic (E5),Q2,4,D271,Enalapril,1
+Semantic (E5),Q2,5,D135,Diltiazem,1
+Semantic (E5),Q2,6,D99,Antiplatelet,0
+Semantic (E5),Q2,7,D73,Antiangina,0
+Semantic (E5),Q2,8,D8,Obat,0
+Semantic (E5),Q2,9,D11,Amil nitrit,0
+Semantic (E5),Q2,10,D257,Covid-19,0
+Semantic (E5),Q3,1,D266,Kanker prostat,0
+Semantic (E5),Q3,2,D32,Abirateron asetat,1
+Semantic (E5),Q3,3,D143,Apalutamida,1
+Semantic (E5),Q3,4,D173,Dutasterid,0
+Semantic (E5),Q3,5,D158,Bikalutamida,1
+Semantic (E5),Q3,6,D101,Antiandrogen nonsteroid,1
+Semantic (E5),Q3,7,D186,Enzalutamida,1
+Semantic (E5),Q3,8,D128,Antiandrogen steroid,1
+Semantic (E5),Q3,9,D63,Alilestrenol,0
+Semantic (E5),Q3,10,D258,Kanker payudara,0
+Semantic (E5),Q4,1,D180,Sindrom Eisenmenger,0
+Semantic (E5),Q4,2,D33,Dekstrokardia,0
+Semantic (E5),Q4,3,D106,Bradikardia,1
+Semantic (E5),Q4,4,D230,Henti jantung,0
+Semantic (E5),Q4,5,D114,Iskemia koroner,0
+Semantic (E5),Q4,6,D218,Penyakit katup jantung,0
+Semantic (E5),Q4,7,D18,Aritmia,1
+Semantic (E5),Q4,8,D187,Penyakit jantung hipertensi,0
+Semantic (E5),Q4,9,D4,Asma jantung,0
+Semantic (E5),Q4,10,D291,Palpitasi,1
+Semantic (E5),Q5,1,D8,Obat,0
+Semantic (E5),Q5,2,D42,Amlodipin,1
+Semantic (E5),Q5,3,D132,Atropin,0
+Semantic (E5),Q5,4,D195,Isosorbid mononitrat,1
+Semantic (E5),Q5,5,D135,Diltiazem,1
+Semantic (E5),Q5,6,D167,Isosorbid dinitrat,1
+Semantic (E5),Q5,7,D9,Anoreksia (gejala),0
+Semantic (E5),Q5,8,D174,Gangguan Identitas Integritas Tubuh,0
+Semantic (E5),Q5,9,D149,Antispasmodik,0
+Semantic (E5),Q5,10,D287,Flumazenil,0
+Semantic (E5),Q6,1,D71,Anoreksia nervosa,1
+Semantic (E5),Q6,2,D127,Bulimia nervosa,1
+Semantic (E5),Q6,3,D241,Orthorexia nervosa,1
+Semantic (E5),Q6,4,D9,Anoreksia (gejala),0
+Semantic (E5),Q6,5,D160,Hiperaktivitas,0
+Semantic (E5),Q6,6,D304,Pika (kelainan),1
+Semantic (E5),Q6,7,D48,Kelainan bawaan,0
+Semantic (E5),Q6,8,D273,Autisme,0
+Semantic (E5),Q6,9,D231,Iritabilitas,0
+Semantic (E5),Q6,10,D240,Cacingan yang ditularkan melalui tanah,0
+Semantic (E5),Q7,1,D41,Kanker kulit,1
+Semantic (E5),Q7,2,D3,Kanker,0
+Semantic (E5),Q7,3,D305,Karsinoma sel skuamosa,1
+Semantic (E5),Q7,4,D258,Kanker payudara,0
+Semantic (E5),Q7,5,D242,Kanker mulut,0
+Semantic (E5),Q7,6,D236,Kanker laring,0
+Semantic (E5),Q7,7,D10,Kanker paru-paru,0
+Semantic (E5),Q7,8,D134,Hipernefroma,0
+Semantic (E5),Q7,9,D298,Karsinoma sel basal,1
+Semantic (E5),Q7,10,D266,Kanker prostat,0
+Semantic (E5),Q8,1,D111,Batuk rejan,1
+Semantic (E5),Q8,2,D281,Faringitis streptokokus,0
+Semantic (E5),Q8,3,D264,Disentri,0
+Semantic (E5),Q8,4,D236,Kanker laring,0
+Semantic (E5),Q8,5,D162,Vaksin batuk rejan,1
+Semantic (E5),Q8,6,D257,Covid-19,0
+Semantic (E5),Q8,7,D41,Kanker kulit,0
+Semantic (E5),Q8,8,D200,Anosmia,0
+Semantic (E5),Q8,9,D141,Bullous impetigo,0
+Semantic (E5),Q8,10,D174,Gangguan Identitas Integritas Tubuh,0
+Semantic (E5),Q9,1,D265,Depresi prenatal,1
+Semantic (E5),Q9,2,D90,Gangguan psikiatri pada persalinan,1
+Semantic (E5),Q9,3,D277,Menyusui dan kesehatan jiwa,1
+Semantic (E5),Q9,4,D264,Disentri,0
+Semantic (E5),Q9,5,D6,Aborsi dan kesehatan mental,0
+Semantic (E5),Q9,6,D219,Psikosis pascapersalinan,1
+Semantic (E5),Q9,7,D273,Autisme,0
+Semantic (E5),Q9,8,D240,Cacingan yang ditularkan melalui tanah,0
+Semantic (E5),Q9,9,D2,Penyakit,0
+Semantic (E5),Q9,10,D58,Gangguan terhadap CDK13,0
+Semantic (E5),Q10,1,D145,Gangguan delusi,1
+Semantic (E5),Q10,2,D181,Parafrenia,1
+Semantic (E5),Q10,3,D107,Delusi,1
+Semantic (E5),Q10,4,D86,Tanda dan gejala,0
+Semantic (E5),Q10,5,D74,Psikosis AI,1
+Semantic (E5),Q10,6,D34,Psikosis,1
+Semantic (E5),Q10,7,D31,Klasifikasi gangguan jiwa,0
+Semantic (E5),Q10,8,D292,Skizofrenia,1
+Semantic (E5),Q10,9,D268,Kebingungan,0
+Semantic (E5),Q10,10,D35,Gangguan stres pascatrauma kompleks,0
+Semantic (E5),Q11,1,D150,Karantina wilayah,1
+Semantic (E5),Q11,2,D177,Karantina wilayah akibat Covid-19,1
+Semantic (E5),Q11,3,D30,Karantina,0
+Semantic (E5),Q11,4,D199,Pembatasan sosial,1
+Semantic (E5),Q11,5,D120,Fasilitas karantina bergerak,0
+Semantic (E5),Q11,6,D100,Candida albicans,0
+Semantic (E5),Q11,7,D130,Karotena,0
+Semantic (E5),Q11,8,D194,Jaringan Registri Kanker Eropa,0
+Semantic (E5),Q11,9,D55,Candida (fungi),0
+Semantic (E5),Q11,10,D2,Penyakit,0
+Semantic (E5),Q12,1,D171,Antitusif,1
+Semantic (E5),Q12,2,D70,Antikolinergik,0
+Semantic (E5),Q12,3,D163,Bupropion,0
+Semantic (E5),Q12,4,D46,Agen mukoaktif,1
+Semantic (E5),Q12,5,D111,Batuk rejan,0
+Semantic (E5),Q12,6,D8,Obat,0
+Semantic (E5),Q12,7,D162,Vaksin batuk rejan,0
+Semantic (E5),Q12,8,D205,Dekstrometorfan,1
+Semantic (E5),Q12,9,D140,Benazepril,0
+Semantic (E5),Q12,10,D132,Atropin,0
+Hybrid (RRF),Q1,1,D191,Vaksin Covid-19,1
+Hybrid (RRF),Q1,2,D148,Vaksin Covid-19 Oxford–AstraZeneca,1
+Hybrid (RRF),Q1,3,D131,Vaksin Covid-19 Moderna,1
+Hybrid (RRF),Q1,4,D175,Vaksin Covid-19 Pfizer–BioNTech,1
+Hybrid (RRF),Q1,5,D204,Vaksin Covid-19 Sputnik V,1
+Hybrid (RRF),Q1,6,D54,CoronaVac,1
+Hybrid (RRF),Q1,7,D257,Covid-19,0
+Hybrid (RRF),Q1,8,D246,Vaksin tifoid,0
+Hybrid (RRF),Q1,9,D162,Vaksin batuk rejan,0
+Hybrid (RRF),Q1,10,D22,Vaksin hepatitis A,0
+Hybrid (RRF),Q2,1,D42,Amlodipin,1
+Hybrid (RRF),Q2,2,D140,Benazepril,1
+Hybrid (RRF),Q2,3,D251,Nifedipin,1
+Hybrid (RRF),Q2,4,D271,Enalapril,1
+Hybrid (RRF),Q2,5,D11,Amil nitrit,0
+Hybrid (RRF),Q2,6,D99,Antiplatelet,0
+Hybrid (RRF),Q2,7,D106,Bradikardia,0
+Hybrid (RRF),Q2,8,D209,Sindrom koroner akut,0
+Hybrid (RRF),Q2,9,D73,Antiangina,0
+Hybrid (RRF),Q2,10,D9,Anoreksia (gejala),0
+Hybrid (RRF),Q3,1,D266,Kanker prostat,0
+Hybrid (RRF),Q3,2,D32,Abirateron asetat,1
+Hybrid (RRF),Q3,3,D173,Dutasterid,0
+Hybrid (RRF),Q3,4,D186,Enzalutamida,1
+Hybrid (RRF),Q3,5,D101,Antiandrogen nonsteroid,1
+Hybrid (RRF),Q3,6,D143,Apalutamida,1
+Hybrid (RRF),Q3,7,D128,Antiandrogen steroid,1
+Hybrid (RRF),Q3,8,D158,Bikalutamida,1
+Hybrid (RRF),Q3,9,D63,Alilestrenol,0
+Hybrid (RRF),Q3,10,D3,Kanker,0
+Hybrid (RRF),Q4,1,D106,Bradikardia,1
+Hybrid (RRF),Q4,2,D18,Aritmia,1
+Hybrid (RRF),Q4,3,D114,Iskemia koroner,0
+Hybrid (RRF),Q4,4,D259,Hipotermia,0
+Hybrid (RRF),Q4,5,D218,Penyakit katup jantung,0
+Hybrid (RRF),Q4,6,D222,Ivabradin,0
+Hybrid (RRF),Q4,7,D291,Palpitasi,1
+Hybrid (RRF),Q4,8,D187,Penyakit jantung hipertensi,0
+Hybrid (RRF),Q4,9,D132,Atropin,0
+Hybrid (RRF),Q4,10,D180,Sindrom Eisenmenger,0
+Hybrid (RRF),Q5,1,D195,Isosorbid mononitrat,1
+Hybrid (RRF),Q5,2,D167,Isosorbid dinitrat,1
+Hybrid (RRF),Q5,3,D42,Amlodipin,1
+Hybrid (RRF),Q5,4,D237,Sindrom Kounis,0
+Hybrid (RRF),Q5,5,D122,Dietilen glikol dinitrat,0
+Hybrid (RRF),Q5,6,D291,Palpitasi,0
+Hybrid (RRF),Q5,7,D222,Ivabradin,1
+Hybrid (RRF),Q5,8,D149,Antispasmodik,0
+Hybrid (RRF),Q5,9,D106,Bradikardia,0
+Hybrid (RRF),Q5,10,D132,Atropin,0
+Hybrid (RRF),Q6,1,D241,Orthorexia nervosa,1
+Hybrid (RRF),Q6,2,D71,Anoreksia nervosa,1
+Hybrid (RRF),Q6,3,D9,Anoreksia (gejala),0
+Hybrid (RRF),Q6,4,D304,Pika (kelainan),1
+Hybrid (RRF),Q6,5,D160,Hiperaktivitas,0
+Hybrid (RRF),Q6,6,D127,Bulimia nervosa,1
+Hybrid (RRF),Q6,7,D273,Autisme,0
+Hybrid (RRF),Q6,8,D231,Iritabilitas,0
+Hybrid (RRF),Q6,9,D31,Klasifikasi gangguan jiwa,0
+Hybrid (RRF),Q6,10,D200,Anosmia,0
+Hybrid (RRF),Q7,1,D41,Kanker kulit,1
+Hybrid (RRF),Q7,2,D305,Karsinoma sel skuamosa,1
+Hybrid (RRF),Q7,3,D258,Kanker payudara,0
+Hybrid (RRF),Q7,4,D3,Kanker,0
+Hybrid (RRF),Q7,5,D242,Kanker mulut,0
+Hybrid (RRF),Q7,6,D266,Kanker prostat,0
+Hybrid (RRF),Q7,7,D297,Adenoma,0
+Hybrid (RRF),Q7,8,D250,Kanker nasofaring,0
+Hybrid (RRF),Q7,9,D298,Karsinoma sel basal,1
+Hybrid (RRF),Q7,10,D10,Kanker paru-paru,0
+Hybrid (RRF),Q8,1,D111,Batuk rejan,1
+Hybrid (RRF),Q8,2,D257,Covid-19,0
+Hybrid (RRF),Q8,3,D162,Vaksin batuk rejan,1
+Hybrid (RRF),Q8,4,D281,Faringitis streptokokus,0
+Hybrid (RRF),Q8,5,D24,Gejala Covid-19,0
+Hybrid (RRF),Q8,6,D236,Kanker laring,0
+Hybrid (RRF),Q8,7,D171,Antitusif,0
+Hybrid (RRF),Q8,8,D205,Dekstrometorfan,0
+Hybrid (RRF),Q8,9,D158,Bikalutamida,0
+Hybrid (RRF),Q8,10,D46,Agen mukoaktif,0
+Hybrid (RRF),Q9,1,D90,Gangguan psikiatri pada persalinan,1
+Hybrid (RRF),Q9,2,D265,Depresi prenatal,1
+Hybrid (RRF),Q9,3,D277,Menyusui dan kesehatan jiwa,1
+Hybrid (RRF),Q9,4,D219,Psikosis pascapersalinan,1
+Hybrid (RRF),Q9,5,D273,Autisme,0
+Hybrid (RRF),Q9,6,D165,Duktus arteriosus paten,0
+Hybrid (RRF),Q9,7,D48,Kelainan bawaan,0
+Hybrid (RRF),Q9,8,D6,Aborsi dan kesehatan mental,0
+Hybrid (RRF),Q9,9,D155,Stres traumatis,0
+Hybrid (RRF),Q9,10,D153,Sindrom Edwards,0
+Hybrid (RRF),Q10,1,D145,Gangguan delusi,1
+Hybrid (RRF),Q10,2,D181,Parafrenia,1
+Hybrid (RRF),Q10,3,D107,Delusi,1
+Hybrid (RRF),Q10,4,D74,Psikosis AI,1
+Hybrid (RRF),Q10,5,D86,Tanda dan gejala,0
+Hybrid (RRF),Q10,6,D34,Psikosis,1
+Hybrid (RRF),Q10,7,D292,Skizofrenia,1
+Hybrid (RRF),Q10,8,D219,Psikosis pascapersalinan,1
+Hybrid (RRF),Q10,9,D89,Disosiasi,0
+Hybrid (RRF),Q10,10,D252,Psikosis yang diinduksi zat,1
+Hybrid (RRF),Q11,1,D150,Karantina wilayah,1
+Hybrid (RRF),Q11,2,D177,Karantina wilayah akibat Covid-19,1
+Hybrid (RRF),Q11,3,D30,Karantina,0
+Hybrid (RRF),Q11,4,D199,Pembatasan sosial,1
+Hybrid (RRF),Q11,5,D120,Fasilitas karantina bergerak,0
+Hybrid (RRF),Q11,6,D194,Jaringan Registri Kanker Eropa,0
+Hybrid (RRF),Q11,7,D257,Covid-19,0
+Hybrid (RRF),Q11,8,D77,Penyakit kuda Afrika,0
+Hybrid (RRF),Q11,9,D85,Cordon sanitaire,1
+Hybrid (RRF),Q11,10,D282,EUROCAT,0
+Hybrid (RRF),Q12,1,D171,Antitusif,1
+Hybrid (RRF),Q12,2,D46,Agen mukoaktif,1
+Hybrid (RRF),Q12,3,D111,Batuk rejan,0
+Hybrid (RRF),Q12,4,D205,Dekstrometorfan,1
+Hybrid (RRF),Q12,5,D162,Vaksin batuk rejan,0
+Hybrid (RRF),Q12,6,D140,Benazepril,0
+Hybrid (RRF),Q12,7,D70,Antikolinergik,0
+Hybrid (RRF),Q12,8,D271,Enalapril,0
+Hybrid (RRF),Q12,9,D8,Obat,0
+Hybrid (RRF),Q12,10,D163,Bupropion,0

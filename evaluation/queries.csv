@@ -1,0 +1,13 @@
+query_id,query,relevant_doc_ids
+Q1,vaksin covid-19,D54;D131;D148;D175;D191;D204
+Q2,obat tekanan darah tinggi,D42;D135;D140;D251;D271
+Q3,obat kanker prostat,D32;D72;D101;D128;D143;D158;D186
+Q4,detak jantung tidak teratur,D18;D105;D106;D144;D291;D299
+Q5,obat nyeri dada,D11;D42;D73;D135;D167;D195;D222;D251;D283
+Q6,gangguan makan,D71;D127;D241;D304
+Q7,kanker kulit,D41;D298;D305
+Q8,batuk seratus hari,D111;D162
+Q9,ibu sedih setelah melahirkan,D90;D219;D265;D277
+Q10,halusinasi dan delusi,D34;D74;D107;D145;D181;D219;D252;D292
+Q11,karantina wilayah,D85;D150;D177;D199
+Q12,obat batuk,D46;D171;D205

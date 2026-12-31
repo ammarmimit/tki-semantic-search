@@ -1,0 +1,5 @@
+,vektor,P@5,R@5,MRR,MAP
+"E5, potongan 200 kata (utama)",1499.0,0.6,0.6538,0.8611,0.7221
+"E5, tanpa dipecah",305.0,0.6333,0.6822,0.9583,0.7714
+"MiniLM, potongan 60 kata",5125.0,0.5167,0.5869,0.8869,0.7155
+"MiniLM, tanpa dipecah",305.0,0.6333,0.684,0.9375,0.7431
