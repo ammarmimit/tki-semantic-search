@@ -3,5 +3,5 @@ pandas
 numpy
 Sastrawi
 onnxruntime
-tokenizers
+tokenizers==0.23.3
 huggingface_hub
